@@ -33,7 +33,7 @@ flutter pub get
 ### Chrome
 
 ```bash
-flutter run -d web-server --web-hostname localhost --web-port 8080 --target lib/main.dart
+flutter run -d web-server --web-hostname localhost --web-port 61275 --target lib/main.dart
 ```
 
 Keep the terminal running and open [http://localhost:8080](http://localhost:8080)

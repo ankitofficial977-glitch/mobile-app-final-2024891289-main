@@ -36,7 +36,7 @@ flutter pub get
 flutter run -d web-server --web-hostname localhost --web-port 61275 --target lib/main.dart
 ```
 
-Keep the terminal running and open [http://localhost:8080](http://localhost:61275/))
+Keep the terminal running and open [http://localhost:61275](http://localhost:61275/)
 in a regular Chrome window. Use the same browser profile and address when
 checking saved favorites after restarting. Full recipe details and online images
 require an internet connection.

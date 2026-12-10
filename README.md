@@ -1,110 +1,85 @@
-# RecipeVault (Flutter 3.50.1)
+# Food Treasure
 
-A recipe explorer for the Mobile App Design final project.
+A Flutter recipe app for the Mobile App Design final project.
 
-| Item | Details |
-| --- | --- |
-| Student name | Shrestha Sanjay |
-| Student ID | 2024891220 |
-| App name | RecipeVault |
-| Flutter | 3.50.1, stable channel |
-| Dart | 3.14.0 |
+## Student Information
 
-## Features
+- **Name:** Pun Ankit
+- **Student ID:** 2024891289
+- **App Name:** Food Treasure
+- **Flutter Version:** 3.50.1
+- **Dart Version:** 3.14.0
 
-- Browse food categories with pictures.
-- View meals in a selected category.
-- Read a recipe's image, category, area/country, ingredients, quantities, and instructions.
-- Search meals by name, with a message when nothing is found.
-- Add and remove favorites using the heart button.
-- Save favorite meal summaries locally with shared_preferences.
-- Switch between Home, Search, and Favorites with bottom navigation.
-- Show loading indicators, error messages, and Retry buttons.
-- View the student's name, ID, and photo on the About screen.
+## App Features
 
-## Run the app
+- View different food categories.
+- Browse meals by category.
+- View complete recipe details.
+- Search recipes by name.
+- Add and remove favorite recipes.
+- Save favorites on the device.
+- Navigate using Home, Search, and Favorites tabs.
+- Show loading and error messages with a Retry button.
+- View student information on the About screen.
 
-Install Flutter 3.50.1. Open the project folder containing pubspec.yaml, then run:
+## How to Run
+
+Open the project folder in VS Code and run:
 
 ```bash
 flutter pub get
-```
-
-### Chrome
-
-```bash
-flutter run -d web-server --web-hostname localhost --web-port 61275 --target lib/main.dart
-```
-
-Keep the terminal running and open [http://localhost:61275](http://localhost:61275/)
-in a regular Chrome window. Use the same browser profile and address when
-checking saved favorites after restarting. Full recipe details and online images
-require an internet connection.
-
-### Android or iOS emulator
-
-Start an emulator with its required platform tools installed, then run:
-
-```bash
-flutter devices
 flutter run
 ```
 
-Select the emulator if Flutter asks which device to use. Native emulator
-verification is still pending.
+To run the app in Chrome:
 
-## Packages and organization
+```bash
+flutter run -d chrome
+```
 
-- http: requests to TheMealDB.
-- shared_preferences: local favorite storage with SharedPreferencesAsync.
-- material_ui: Material widgets.
-- models: Category and Meal data classes.
-- services: API requests and favorite storage.
-- screens: Home, meal list, recipe details, Search, Favorites, and About.
-- widgets: the reusable meal card.
+## Packages Used
 
-The profile photo is configured in lib/app_info.dart and registered through
-pubspec.yaml's assets section.
+- **http:** To get recipe information from the API.
+- **shared_preferences:** To save favorite recipes.
+- **Flutter Material:** To design the app interface.
 
-## Code checks
+## Project Structure
+
+- `models` – Recipe and category data.
+- `services` – API and favorite storage.
+- `screens` – App screens.
+- `widgets` – Reusable UI components.
+
+## Screenshots
+
+Add screenshots of your app below:
+
+### Home Screen
+![Home](docs/screenshots/home.png)
+
+### Recipe Details
+![Recipe Details](docs/screenshots/recipe.png)
+
+### Favorites
+![Favorites](docs/screenshots/favorites.png)
+
+## Data Source
+
+Recipe information and images are provided by [TheMealDB](https://www.themealdb.com/api.php).
+
+## Testing
+
+Run the following commands to check the project:
 
 ```bash
 flutter analyze
 flutter test
 ```
 
-Latest reported results:
+**Latest reported results:**
+- Flutter Analyze: No issues found.
+- Flutter Test: 5 tests passed.
 
-- flutter analyze: No issues found.
-- flutter test: 5 tests passed.
+## Optional Features
 
-The tests cover ingredient quantities, blank and missing fields, country
-fallback, and JSON encoding and decoding of favorite summaries. They use sample
-data without making API requests.
-
-## Screenshots
-
-Add three screenshots taken from the running app at these exact paths.
-
-### Home
-
-![Home categories](docs/screenshots/home.png)
-
-### Recipe details
-
-![Recipe details](docs/screenshots/recipe.png)
-
-### Favorites
-
-![Saved favorites](docs/screenshots/favorites.png)
-
-## Optional extensions
-
-None implemented. The app focuses on the required recipe features and student
-personalization.
-
-## Data source
-
-Recipe information and food images come from
-[TheMealDB](https://www.themealdb.com/api.php), using its public educational test
-key, 1.
+No optional extensions implemented.
